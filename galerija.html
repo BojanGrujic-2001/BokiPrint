@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galerija radova | BokiPrint</title>
+  <meta name="description" content="Fotografije i snimci naših 3D štampanih radova: figurice, zamenski delovi, prototipovi i predmeti za kuću.">
+
+  <!-- Open Graph (link previews on Viber, Instagram, Facebook).
+       Change og:image to a full https:// URL once the site URL is final. -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sr_RS">
+  <meta property="og:site_name" content="BokiPrint">
+  <meta property="og:title" content="Galerija radova | BokiPrint">
+  <meta property="og:description" content="Fotografije i snimci naših 3D štampanih radova: figurice, zamenski delovi, prototipovi i predmeti za kuću.">
+  <meta property="og:image" content="images/brand/og-image.jpg">
+
+  <link rel="icon" href="images/brand/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/brand/favicon.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png">
+
+  <!-- CDNs: one font family + icons only (identical on every page) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#sadrzaj">Preskoči na sadržaj</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/brand/logo.svg" alt="BokiPrint – početna" width="150" height="38">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="glavni-meni" aria-label="Otvori meni">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i> Meni
+      </button>
+      <nav id="glavni-meni" class="site-nav" aria-label="Glavni meni">
+        <ul>
+          <li><a href="index.html">Početna</a></li>
+          <li><a href="proizvodi.html">Proizvodi</a></li>
+          <li><a href="modelovanje.html">3D modelovanje</a></li>
+          <li><a href="galerija.html" aria-current="page">Galerija</a></li>
+          <li><a href="cenovnik.html">Cenovnik</a></li>
+          <li><a href="faq.html">Česta pitanja</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="sadrzaj">
+    <section class="page-title">
+      <div class="container">
+        <h1>Galerija radova</h1>
+        <p>Izbor radova koje smo odštampali. Kliknite na fotografiju da je otvorite u punoj veličini.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid--3">
+        <!-- Copy this block to add a new item -->
+        <figure class="gallery-item">
+          <a href="images/gallery/stampa-u-toku.jpg">
+            <img src="images/gallery/stampa-u-toku.jpg" alt="3D štampač tokom štampe narandžastog dela" width="1200" height="900" loading="lazy">
+          </a>
+          <figcaption><strong>Štampa u toku</strong> · PLA</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <a href="images/gallery/figurica-macka.jpg">
+            <img src="images/gallery/figurica-macka.jpg" alt="Figurica mačke odštampana u sivoj boji" width="1200" height="900" loading="lazy">
+          </a>
+          <figcaption><strong>Figurica mačke</strong> · PLA, siva</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <a href="images/gallery/zamenski-deo-nosac.jpg">
+            <img src="images/gallery/zamenski-deo-nosac.jpg" alt="Zamenski plastični nosač za policu" width="1200" height="900" loading="lazy">
+          </a>
+          <figcaption><strong>Zamenski nosač police</strong> · PETG, crna</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <a href="images/gallery/prototip-kutija.jpg">
+            <img src="images/gallery/prototip-kutija.jpg" alt="Prototip kutije za elektroniku sa poklopcem" width="1200" height="900" loading="lazy">
+          </a>
+          <figcaption><strong>Kutija za elektroniku</strong> · PETG, bela</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <a href="images/gallery/lampa-abazur.jpg">
+            <img src="images/gallery/lampa-abazur.jpg" alt="Abažur za lampu sa šupljikavim uzorkom" width="1200" height="900" loading="lazy">
+          </a>
+          <figcaption><strong>Abažur za lampu</strong> · PLA, bela</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <a href="images/gallery/kuke-za-zid.jpg">
+            <img src="images/gallery/kuke-za-zid.jpg" alt="Set zidnih kuka za ključeve" width="1200" height="900" loading="lazy">
+          </a>
+          <figcaption><strong>Zidne kuke</strong> · PLA, crna</figcaption>
+        </figure>
+        <!-- Video: copy this block to add a new clip (MP4/H.264, under ~30 s, muted) -->
+        <figure class="gallery-item">
+          <video controls muted playsinline preload="none" poster="videos/gallery/timelapse-figurica.jpg" width="1280" height="720">
+            <source src="videos/gallery/timelapse-figurica.mp4" type="video/mp4">
+            Vaš pregledač ne podržava video. <a href="videos/gallery/timelapse-figurica.mp4">Preuzmite snimak</a>.
+          </video>
+          <figcaption><strong>Timelapse štampe figurice</strong> · PLA</figcaption>
+        </figure>
+        </div>
+        <p class="note">Više radova i snimaka pogledajte na našem <a href="https://www.instagram.com/[INSTAGRAM]/">Instagram profilu</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>BokiPrint</h2>
+          <p>3D štampa i 3D modelovanje po meri: figurice, prototipovi i predmeti za kuću.</p>
+          <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> [GRAD]</p>
+        </div>
+        <div>
+          <h2>Kontakt</h2>
+          <ul class="footer-list">
+            <li><a href="mailto:[EMAIL]"><i class="fa-solid fa-envelope" aria-hidden="true"></i>[EMAIL]</a></li>
+            <li><a href="tel:+[TELEFON]"><i class="fa-solid fa-phone" aria-hidden="true"></i>+[TELEFON]</a></li>
+            <li><a href="viber://chat?number=%2B[TELEFON]"><i class="fa-brands fa-viber" aria-hidden="true"></i>Viber</a></li>
+            <li><a href="https://wa.me/[TELEFON]"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>WhatsApp</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Pratite nas</h2>
+          <ul class="footer-list">
+            <li><a href="https://www.instagram.com/[INSTAGRAM]/"><i class="fa-brands fa-instagram" aria-hidden="true"></i>Instagram</a></li>
+          </ul>
+          <ul class="footer-list">
+            <li><a href="kontakt.html">Pošaljite upit</a></li>
+            <li><a href="cenovnik.html">Cenovnik i materijali</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">© 2026 BokiPrint. Sva prava zadržana.</p>
+    </div>
+  </footer>
+</body>
+</html>
